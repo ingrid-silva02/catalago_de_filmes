@@ -28,3 +28,17 @@ body {
     border-bottom: 2px solid #E75480;
     padding: 15px;
 }
+
+/* Tabela */
+.table-filmes {
+    width: 100%;
+    background-color: #FFF5F8;
+    border-collapse: collapse;
+}
+
+/* Cabeçalho da tabela */
+.table-filmes th {
+    background-color: #F4A6C1;
+    color: white;
+    padding: 15px;
+}
