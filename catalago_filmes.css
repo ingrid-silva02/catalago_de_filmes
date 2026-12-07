@@ -1,0 +1,30 @@
+/* Configuração geral */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Corpo da página */
+body {
+    background-color: #FFE4EC;
+    color: #444;
+    font-family: Arial, sans-serif;
+}
+
+/* Conteúdo principal */
+.main-content {
+    width: 95%;
+    margin: 20px auto;
+}
+
+/* Título */
+.header-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header-title h1 {
+    color: #E75480;
+    border-bottom: 2px solid #E75480;
+    padding: 15px;
+}
