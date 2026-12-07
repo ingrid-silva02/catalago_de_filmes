@@ -1,0 +1,26 @@
+{
+  "name": "catalago_de_filmes",
+  "version": "1.0.0",
+  "description": "Catálogo de filmes utilizando tecnologia HTML e CSS para organizar os dados dos filmes em uma tabela",
+  "keywords": [
+    "HTML",
+    "CSS",
+    "HTML",
+    "semantico",
+    "tabelas",
+    "filmes",
+    "lançamentos",
+    "cinema",
+    "acessibilidade"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ingrid-silva02/catalago_de_filmes.git"
+  },
+  "license": "ISC",
+  "author": "Ingrid",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
