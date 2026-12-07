@@ -66,3 +66,10 @@ iframe {
     width: 250px;
     height: 150px;
 }
+
+/* Rodapé */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
