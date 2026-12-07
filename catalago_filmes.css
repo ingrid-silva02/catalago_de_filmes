@@ -55,3 +55,14 @@ body {
     color: #E75480;
     font-weight: bold;
 }
+
+/* Imagens */
+.cartaz {
+    width: 120px;
+}
+
+/* Vídeos */
+iframe {
+    width: 250px;
+    height: 150px;
+}
