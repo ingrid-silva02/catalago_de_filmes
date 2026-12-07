@@ -42,3 +42,16 @@ body {
     color: white;
     padding: 15px;
 }
+
+/* Informações dos filmes */
+.table-filmes td {
+    border: 1px solid #F4B6CA;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Nome dos filmes */
+.nome-filme {
+    color: #E75480;
+    font-weight: bold;
+}
