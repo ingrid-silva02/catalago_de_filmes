@@ -19,7 +19,7 @@ A plataforma reúne informações detalhadas de **4 produções** (3 títulos em
 ## 🛠️ Tecnologias Utilizadas
 
 * **HTML5 Semântico & Acessibilidade:**
-  * Uso de tags semânticas estruturais[cite: 11].
+  * Uso de tags semânticas estruturais.
   * Organização de informações tabulares com o atributo `scope` (ex.: `scope="col"`).
   * Implementação de atributos `aria-label` para leitores de tela.
   * Inclusão obrigatória da `<meta name="description">` para SEO.
