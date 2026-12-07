@@ -12,11 +12,7 @@ body {
     color: #444;
     font-family: Arial, sans-serif;
 }
-p{
-    color: #d10069;
-    font-weight: bold;
 
-}
 /* Conteúdo principal */
 .main-content {
     width: 98%;
