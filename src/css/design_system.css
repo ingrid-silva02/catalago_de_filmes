@@ -1,0 +1,32 @@
+
+
+:root {
+    /* Cores */
+    --cor-fundo: #FFE4EC;
+    --cor-principal: #E75480;
+    --cor-secundaria: #F4A6C1;
+    --cor-borda: #F4B6CA;
+    --cor-texto: #444444;
+    --cor-branco: #FFFFFF;
+    --cor-tabela: #FFF5F8;
+    --cor-rodape: #888888;
+
+    /* Tipografia */
+    --fonte-principal: Arial, sans-serif;
+    --tamanho-titulo: 28px;
+    --tamanho-texto: 14px;
+    --tamanho-pequeno: 13px;
+
+    /* Espaçamentos */
+    --espacamento-pequeno: 10px;
+    --espacamento-medio: 20px;
+    --espacamento-grande: 40px;
+
+    /* Bordas */
+    --borda-padrao: 1px solid var(--cor-borda);
+    --borda-titulo: 2px solid var(--cor-principal);
+
+    /* Sombras */
+    --sombra-padrao: 0 2px 8px rgba(231, 84, 128, 0.15);
+}
+

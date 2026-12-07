@@ -1,0 +1,107 @@
+/* Importação do Design System */
+@import "./design_system.css";
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--fonte-principal);
+}
+
+/* Conteúdo principal */
+.main-content {
+    width: 98%;
+    margin: var(--espacamento-medio) auto;
+}
+
+/* Título */
+.header-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header-title h1 {
+    color: var(--cor-principal);
+    border-bottom: var(--borda-titulo);
+    padding: 15px;
+}
+
+/* Tabela */
+.table-filmes {
+    width: 100%;
+    background-color: var(--cor-tabela);
+    border-collapse: collapse;
+    box-shadow: var(--sombra-padrao);
+}
+
+/* Espaço entre as tabelas */
+.tabela-lancamento {
+    margin-top: var(--espacamento-grande);
+}
+
+/* Cabeçalho da tabela */
+.table-filmes th {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branco);
+    padding: 12px 6px;
+    font-size: var(--tamanho-texto);
+}
+
+/* Informações dos filmes */
+.table-filmes td {
+    border: var(--borda-padrao);
+    padding: 7px;
+    text-align: center;
+    line-height: 1.3;
+    font-size: var(--tamanho-pequeno);
+    width: 12%;
+}
+
+/* Nome dos filmes */
+.nome-filme {
+    color: var(--cor-principal);
+    font-weight: bold;
+}
+
+/* Imagens */
+.cartaz {
+    width: 110px;
+}
+
+/* Áudios */
+audio {
+    width: 145px;
+}
+
+/* Vídeos */
+iframe {
+    width: 180px;
+    height: 110px;
+    border: none;
+}
+
+/* Centralizar lista de elenco */
+.table-filmes td ul {
+    list-style-position: inside;
+    padding: 0;
+    text-align: center;
+}
+
+.table-filmes td ul li {
+    text-align: center;
+    font-size: var(--tamanho-pequeno);
+}
+
+/* Rodapé */
+.footer {
+    text-align: center;
+    padding: var(--espacamento-medio);
+    color: var(--cor-rodape);
+}
