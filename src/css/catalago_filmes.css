@@ -1,3 +1,4 @@
+
 /* Configuração geral */
 * {
     margin: 0;
@@ -35,7 +36,11 @@ body {
     width: 100%;
     background-color: #FFF5F8;
     border-collapse: collapse;
-   
+}
+
+/* Espaço entre as tabelas */
+.tabela-lancamento {
+    margin-top: 40px;
 }
 
 /* Cabeçalho da tabela */
@@ -53,7 +58,7 @@ body {
     text-align: center;
     line-height: 1.4;
     font-size: 14px;
-   
+    width: 12%;
 }
 
 /* Nome dos filmes */
@@ -64,7 +69,6 @@ body {
 
 /* Sinopse */
 .table-filmes td {
-    width: 12%;
     padding: 7px;
     font-size: 13px;
     line-height: 1.3;
