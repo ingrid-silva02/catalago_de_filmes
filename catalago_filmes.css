@@ -83,6 +83,13 @@ iframe {
     text-align: center;
 }
 
+.p{
+    color: #d10069;
+    font-weight: bold;
+
+}
+
+
 /* Rodapé */
 .footer {
     text-align: center;
@@ -90,9 +97,4 @@ iframe {
     color: #888;
 }
 
-p{
-    color: #d10069;
-    font-weight: bold;
-
-}
 
