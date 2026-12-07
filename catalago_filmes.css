@@ -90,13 +90,3 @@ iframe {
     color: #888;
 }
 
-/* Ajuste para telas menores */
-@media (max-width: 768px) {
-    .main-content {
-        width: 100%;
-    }
-
-    .table-filmes {
-        min-width: 1200px;
-    }
-}

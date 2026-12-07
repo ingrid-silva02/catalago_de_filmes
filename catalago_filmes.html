@@ -1,15 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Catálogo de filmes utilizando HTML e CSS">
+
     <title>Catálogo de Filmes 🎬</title>
+
     <link rel="stylesheet" href="./catalago_filmes.css">
 </head>
-
 <body>
 
     <main class="main-content">
@@ -17,18 +16,17 @@
         <!-- Cabeçalho -->
         <header class="header-title">
             <h1>Catálogo de Filmes 🎬</h1>
-            <p>Confira seus filmes favoritos!</p>
         </header>
 
-        <!-- Conteúdo principal -->
+        <!-- Tabela de filmes -->
         <table class="table-filmes">
 
             <thead>
-
                 <tr>
                     <th>Filme</th>
                     <th>Cartaz</th>
                     <th>Sinopse</th>
+                    <th>Resenha</th>
                     <th>Trailer</th>
                     <th>Lançamento</th>
                     <th>Última exibição</th>
@@ -40,6 +38,7 @@
 
                 <!-- Filme 1 -->
                 <tr>
+
                     <td class="nome-filme">
                         Os Farofeiros 3
                     </td>
@@ -56,6 +55,10 @@
                         o casamento de Anita, mas acaba envolvida
                         em mentiras financeiras, perrengues e
                         muitas confusões.
+                    </td>
+
+                    <td>
+                        <audio src="./img/audio/os_farofeiros_3.mp3" controls>Audio Farofeiros 3</audio>
                     </td>
 
                     <td>
@@ -79,10 +82,12 @@
                             <li>Antônio Fragoso</li>
                         </ul>
                     </td>
+
                 </tr>
 
                 <!-- Filme 2 -->
                 <tr>
+
                     <td class="nome-filme">
                         Minha Melhor Amiga
                     </td>
@@ -98,6 +103,10 @@
                         amigas na casa dos 50 anos que viajam para
                         a Europa após suas filhas adolescentes
                         irem estudar em Portugal.
+                    </td>
+
+                    <td>
+                         <audio src="./img/audio/minha_melhor_amiga.mp3" controls>Audio Minha Melhor Amiga </audio>
                     </td>
 
                     <td>
@@ -120,10 +129,12 @@
                             <li>Gabi Amaral</li>
                         </ul>
                     </td>
+
                 </tr>
 
                 <!-- Filme 3 -->
                 <tr>
+
                     <td class="nome-filme">
                         Minha Mãe É uma Peça 3
                     </td>
@@ -139,6 +150,10 @@
                         enfrentar a casa vazia e descobrir que
                         seus filhos estão formando novas famílias.
                         Marcelina está grávida e Juliano vai casar.
+                    </td>
+
+                    <td>
+                         <audio src="./img/audio/minha_mãe_é_uma_peça 3.mp3" controls>Audio Minha Mãe é uma peça 3</audio>
                     </td>
 
                     <td>
@@ -165,30 +180,42 @@
                             <li>Malu Valle</li>
                         </ul>
                     </td>
+
                 </tr>
 
-                 <!-- Filme 4 -->
+                <!-- Filme 4 -->
                 <tr>
+
                     <td class="nome-filme">
-                        Frozen 3 
+                        Frozen 3
+                        <p>Lançamento</p>
+        
                     </td>
 
                     <td>
                         <img class="cartaz"
                         src="./img/frozen 3.jpg"
-                        alt="Cartaz de  Frozen 3">
+                        alt="Cartaz de Frozen 3">
                     </td>
 
                     <td>
-                         Acompanha os preparativos para o "casamento do século" da Rainha Anna com Kristoff em Arendelle e uma nova jornada mágica ao lado de Elsa. Durante a celebração, um chamado ou mistério leva as irmãs a novos desafios desconhecidos e a um lugar ainda mais frio e perigoso, enquanto a família real se prepara para a chegada de um novo integrante misterioso.
+                        Acompanha os preparativos para o casamento
+                        da Rainha Anna com Kristoff em Arendelle
+                        e uma nova jornada mágica ao lado de Elsa.
+                        Durante a celebração, um mistério leva
+                        as irmãs a novos desafios.
                     </td>
 
                     <td>
-                        <iframe width="560" height="315" src="https://www.youtube.com/embed/xJgAypHXCZo?si=DNeCzzQopVy-TXRN" 
-                        title="YouTube video player" 
-                        frameborder="0" 
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                         <audio src="./img/audio/frozen 3.mp3" controls>Audio Frozen 3</audio>
+                    </td>
+
+                    <td>
+                        <iframe
+                        src="https://www.youtube.com/embed/xJgAypHXCZo"
+                        title="Trailer Frozen 3"
+                        allowfullscreen>
+                        </iframe>
                     </td>
 
                     <td>24/11/2027</td>
@@ -203,6 +230,7 @@
                             <li>Jonathan Groff</li>
                         </ul>
                     </td>
+
                 </tr>
 
             </tbody>
@@ -211,11 +239,11 @@
 
     </main>
 
-
     <!-- Rodapé -->
     <footer class="footer">
-        <p>🎬 Meu Catálogo de Filmes </p>
+        <p>🎬 Meu Catálogo de Filmes</p>
     </footer>
 
 </body>
 </html>
+
